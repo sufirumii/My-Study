@@ -11,10 +11,12 @@ This repository contains my study materials covering AI, Data Structures and Alg
 <details>
 <summary><b>Click to open the DSA code</b></summary>
 
+### Basics
+
 ```python
 # Data Structures and Algorithms
 
-# Data Structures : It is about how Data cam be stored in different structures
+# Data Structures : It is about how Data can be stored in different structures
 
 # Algorithms : Solving problems, often by searching through and manipulating data
 # structures
@@ -29,11 +31,14 @@ This repository contains my study materials covering AI, Data Structures and Alg
 
 # DSA is about finding efficient ways to store and retrieve data,
 # to perform operations on data, and to solve specific problems.
+```
 
-#--------------------------------------------------------------------------#
+### Arrays
 
-# Topic : Arrays :
+<details>
+<summary><b>DSA Arrays</b></summary>
 
+```python
 # DSA Arrays
 
 # Data Structure to store multiple elements.
@@ -47,9 +52,14 @@ for x in array:
     if x < LowestValue:
         LowestValue = x
 print('Lowest Value: ', LowestValue)
+```
 
+</details>
 
+<details>
+<summary><b>DSA Bubble Sort</b></summary>
 
+```python
 # DSA Bubble Sort
 
 # Algorithm used to sort an array from the lowest value to the highest value.
@@ -65,8 +75,14 @@ for x in range(n-1):
             array[y], array[y+1] = array[y+1], array[y]
 
 print("Sorted Array: ", array)
+```
 
+</details>
 
+<details>
+<summary><b>DSA Selection Sort</b></summary>
+
+```python
 # DSA Selection Sort
 # Finds the lowest value in an array and moves it to the front of array.
 # Time Complexity of Selection Sort is O(n^2)
@@ -84,9 +100,14 @@ for x in range(n-1):
     min_value = array.pop(min_index)
     array.insert(x, min_value)
 print("Sorted Array: ", array)
+```
 
+</details>
 
+<details>
+<summary><b>DSA Insertion Sort</b></summary>
 
+```python
 # DSA Insertion Sort
 # This is a method where one part of the array holds the sorted values and the other
 # part of the array holds unsorted values
@@ -106,9 +127,14 @@ for x in range(1,n):
     array.insert(insert_index, current_value)
 
 print("Sorted Array: ", array)
+```
 
+</details>
 
+<details>
+<summary><b>DSA Quicksort</b></summary>
 
+```python
 # DSA Quicksort
 # One of the fastest sorting algorithms.
 # Chooses one of the values as the Pivot element and moves the other
@@ -141,5 +167,198 @@ array = [64,34,25,12,22,11,90,5]
 quicksort(array)
 print("Sorted Array: ", array)
 ```
+
+</details>
+
+<details>
+<summary><b>DSA Counting Sort</b></summary>
+
+```python
+# DSA Counting Sort
+# The Counting Sort Algorithm sorts an array by counting the number of times
+# each value occurs
+# Time Complexity : O(n + k)
+
+
+def countingSort(arr):
+    if not arr:
+        return arr
+
+    max_val = max(arr)
+    count = [0] * (max_val + 1)
+
+    for num in arr:
+        count[num] += 1
+
+    arr[:] = []
+
+    for num, freq in enumerate(count):
+        arr.extend([num] * freq)
+    return arr
+
+unsortedArr = [4, 2, 2, 6, 3, 3, 1, 6, 5, 2, 3]
+sortedArr = countingSort(unsortedArr)
+print("Sorted array:", sortedArr)
+```
+
+</details>
+
+<details>
+<summary><b>DSA Radix Sort</b></summary>
+
+```python
+# DSA Radix Sort
+# Sorts an array by individual digits, starting with the least significant
+# digit (the rightmost one)
+# The Time Complexity for Radix Sort is O(n.k)
+
+
+Array = [170, 45, 75, 90, 802, 24, 2, 66]
+print("Original Array:", Array)
+
+radixArray = [[], [], [], [], [], [], [], [], [], []]
+
+maxVal = max(Array)
+exp = 1
+
+while maxVal // exp > 0:
+
+    while len(Array) > 0:
+        val = Array.pop()
+        radixIndex = (val // exp) % 10
+        radixArray[radixIndex].append(val)
+
+    for bucket in radixArray:
+        while len(bucket) > 0:
+            val = bucket.pop()
+            Array.append(val)
+
+    exp *= 10
+
+print("Sorted Array:", Array)
+```
+
+</details>
+
+<details>
+<summary><b>DSA Merge Sort</b></summary>
+
+```python
+# DSA Merge Sort
+# This is a divide and conquer algorithm that sorts an array by first breaking
+# it down into smaller arrays, and then, building the array back together
+# the correct way so that it is sorted
+# Time Complexity : O(n.logn)
+
+
+def mergeSort(arr):
+    if len(arr) <= 1:
+        return arr
+
+    mid = len(arr) // 2
+    leftHalf = arr[:mid]
+    rightHalf = arr[mid:]
+
+    sortedLeft = mergeSort(leftHalf)
+    sortedRight = mergeSort(rightHalf)
+
+    return merge(sortedLeft, sortedRight)
+
+
+def merge( left, right):
+    result = []
+    i = j = 0
+
+    while i < len(left) and j < len(right):
+        if left[i] < right[j]:
+            result.append(left[i])
+            i += 1
+
+        else:
+            result.append(right[j])
+            j += 1
+
+    result.extend(left[i:])
+    result.extend(right[j:])
+    return result
+
+
+unsortedArr = [64, 34, 25, 12, 22, 11, 90, 5]
+sortedArr = mergeSort(unsortedArr)
+print("Sorted array:", sortedArr)
+```
+
+</details>
+
+<details>
+<summary><b>DSA Linear Search</b></summary>
+
+```python
+# DSA Linear Search
+# Searches through the array and returns the index of the value it searches for.
+# Time Complexity for Linear Search is O(n)
+
+
+def linearSearch(arr, targetVal):
+
+    for i in range(len(arr)):
+        if arr[i] == targetVal:
+            return i
+    return -1
+
+arr = [3,7,2,9,5]
+targetVal = 9
+
+result  = linearSearch(arr, targetVal)
+
+if result != -1:
+
+    print("Value", targetVal, "found at  index", result)
+else:
+    print("Value", targetVal,"not found")
+```
+
+</details>
+
+<details>
+<summary><b>DSA Binary Search</b></summary>
+
+```python
+# DSA Binary Search
+# Searches through an array and returns the index of the value it searches for
+# Time Complexity here is O(log2n)
+
+
+def binarySearch(arr, targetVal):
+    left = 0
+    right = len(arr) - 1
+
+    while left <= right:
+        mid = (left + right) // 2
+
+        if arr[mid] == targetVal:
+            return mid
+
+        if arr[mid] < targetVal:
+            left = mid + 1
+
+        else:
+            right = mid - 1
+
+    return -1
+
+Array = [1, 3, 5, 7, 9, 11, 13, 15, 17, 19]
+Target = 15
+
+result = binarySearch(Array, Target)
+
+if result != -1:
+    print("Value", Target, "found at index", result)
+
+else:
+    print("Target not found in array!")
+```
+
+</details>
 
 </details>
