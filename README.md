@@ -361,4 +361,219 @@ else:
 
 </details>
 
+### Linked Lists
+
+<details>
+<summary><b>DSA Linked Lists in Memory</b></summary>
+
+```python
+# Topic : Linked Lists
+
+# DSA Linked Lists in Memory
+# A Linked List is, as the word implies, a list where the nodes
+# are linked together. Each node contains data and a pointer.
+# The way they are linked together is that each node points to
+# where in the memory the next node is placed.
+
+
+# Linked List Implementation in Python and Java
+# Basic Linked List in Python
+
+class Node:
+    def __init__(self,data):
+        self.data = data
+        self.next = None
+
+node1 = Node(3)
+node2 = Node(5)
+node3 = Node(13)
+node4 = Node(2)
+
+
+node1.next = node2
+node2.next = node3
+node3.next = node4
+
+currentNode = node1
+while currentNode:
+    print(currentNode.data, end=" -> ")
+    currentNode = currentNode.next
+print("null")
+```
+
+</details>
+
+<details>
+<summary><b>DSA Singly Linked List</b></summary>
+
+```python
+# DSA Linked Lists Types
+
+# Singly , Doubly, and Circular
+
+# Linked List Implementations
+
+# 1 Singly Linked List Implementation
+
+
+class Node:
+    def __init__(self,data):
+        self.data = data
+        self.next = None
+
+node1 = Node(3)
+node2 = Node(5)
+node3 = Node(13)
+node4 = Node(2)
+
+node1.next = node2
+node2.next = node3
+node3.next = node4
+
+currentNode = node1
+
+while currentNode:
+    print(currentNode.data, end=" ->")
+    currentNode = currentNode.next
+print("null")
+```
+
+</details>
+
+<details>
+<summary><b>DSA Doubly Linked List</b></summary>
+
+```python
+#2 Doubly Linked List Implementation
+
+class Node:
+    def __init__(self,data):
+        self.data = data
+        self.next = None
+        self.prev = None
+
+
+node1 = Node(3)
+node2 = Node(5)
+node3 = Node(13)
+node4 = Node(2)
+
+
+node1.next = node2
+
+
+node2.prev = node1
+node2.next = node3
+
+node3.prev = node2
+node3.next = node4
+
+node4.prev= node3
+
+
+print("\n Traversing Forward:")
+currentNode = node1
+while currentNode:
+    print(currentNode.data, end=" -> ")
+    currentNode = currentNode.next
+print("null")
+
+print("\nTraversing Backward:")
+currentNode = node4
+while currentNode:
+    print(currentNode.data, end=" -> ")
+    currentNode = currentNode.prev
+print("null")
+```
+
+</details>
+
+<details>
+<summary><b>DSA Circular Singly Linked List</b></summary>
+
+```python
+#3 Circular Singly Linked List Implementation
+
+class Node:
+    def __init__(self,data):
+        self.data = data
+        self.next = None
+
+node1 = Node(3)
+node2 = Node(5)
+node3 = Node(13)
+node4 = Node(2)
+
+node1.next = node2
+node2.next = node3
+node3.next = node4
+node4.next = node1
+
+currentNode = node1
+startNode = node1
+print(currentNode.data, end=" ->")
+currentNode = currentNode.next
+
+while currentNode != startNode:
+    print(currentNode.data, end=" ->")
+    currentNode = currentNode.next
+print("...")
+```
+
+</details>
+
+<details>
+<summary><b>DSA Circular Doubly Linked List</b></summary>
+
+```python
+# Circular Doubly Linked List Implementation
+
+class Node:
+    def __init__(self,data):
+        self.data = data
+        self.next = None
+        self.prev = None
+
+node1 = Node(3)
+node2 = Node(5)
+node3 = Node(13)
+node4 = Node(2)
+
+node1.next = node2
+node1.prev = node4
+
+node2.prev = node1
+node2.next = node3
+
+node3.prev = node2
+node3.next = node4
+
+node4.prev = node3
+node4.next = node1
+
+print("\nTraversing forward:")
+currentNode = node1
+startNode = node1
+print(currentNode.data, end=" -> ")
+currentNode = currentNode.next
+
+while currentNode != startNode:
+    print(currentNode.data, end=" -> ")
+    currentNode = currentNode.next
+print("...")
+
+print("\nTraversing backward:")
+currentNode = node4
+startNode = node4
+print(currentNode.data, end=" -> ")
+currentNode = currentNode.prev
+
+while currentNode != startNode:
+    print(currentNode.data, end=" -> ")
+    currentNode = currentNode.prev
+print("...")
+```
+
+</details>
+
 </details>
