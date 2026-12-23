@@ -8,10 +8,10 @@ This repository contains my study materials covering AI, Data Structures and Alg
 
 ## DSA
 
-<details>
-<summary><b>Click to open the DSA code</b></summary>
+Click a topic to open it, then click a sub-topic to see the code.
 
-### Basics
+<details>
+<summary><b>Basics</b></summary>
 
 ```python
 # Data Structures and Algorithms
@@ -33,10 +33,15 @@ This repository contains my study materials covering AI, Data Structures and Alg
 # to perform operations on data, and to solve specific problems.
 ```
 
-### Arrays
+</details>
 
 <details>
 <summary><b>Arrays</b></summary>
+
+<blockquote>
+
+<details>
+<summary><b>Find the Lowest Value</b></summary>
 
 ```python
 # Arrays
@@ -55,6 +60,15 @@ print('Lowest Value: ', LowestValue)
 ```
 
 </details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary><b>Sorting</b></summary>
+
+<blockquote>
 
 <details>
 <summary><b>Bubble Sort</b></summary>
@@ -290,6 +304,15 @@ print("Sorted array:", sortedArr)
 
 </details>
 
+</blockquote>
+
+</details>
+
+<details>
+<summary><b>Searching</b></summary>
+
+<blockquote>
+
 <details>
 <summary><b>Linear Search</b></summary>
 
@@ -361,7 +384,14 @@ else:
 
 </details>
 
-### Linked Lists
+</blockquote>
+
+</details>
+
+<details>
+<summary><b>Linked Lists</b></summary>
+
+<blockquote>
 
 <details>
 <summary><b>Linked Lists in Memory</b></summary>
@@ -780,9 +810,14 @@ traverseAndPrint(node1)
 
 </details>
 
-### Stacks and Queues
+</blockquote>
 
-#### Stacks
+</details>
+
+<details>
+<summary><b>Stacks</b></summary>
+
+<blockquote>
 
 <details>
 <summary><b>Introduction</b></summary>
@@ -958,8 +993,30 @@ print("Size: ", myStack.stackSize())
 
 </details>
 
-#### Queues
+</blockquote>
+
+</details>
+
+<details>
+<summary><b>Queues</b></summary>
 
 Coming next.
+
+</details>
+
+<details>
+<summary><b>Time Complexity Cheat Sheet</b></summary>
+
+| Topic | Average time | Worst time |
+|---|---|---|
+| Bubble, Selection, Insertion Sort | O(n²) | O(n²) |
+| Quicksort | O(n log n) | O(n²) |
+| Merge Sort | O(n log n) | O(n log n) |
+| Counting Sort (k = largest value) | O(n + k) | O(n + k) |
+| Radix Sort (d = digits in largest value) | O(n · d) | O(n · d) |
+| Linear Search | O(n) | O(n) |
+| Binary Search | O(log n) | O(log n) |
+| Linked List search, insert or delete by position | O(n) | O(n) |
+| Stack push, pop, peek | O(1) | O(1) |
 
 </details>
