@@ -36,10 +36,10 @@ This repository contains my study materials covering AI, Data Structures and Alg
 ### Arrays
 
 <details>
-<summary><b>DSA Arrays</b></summary>
+<summary><b>Arrays</b></summary>
 
 ```python
-# DSA Arrays
+# Arrays
 
 # Data Structure to store multiple elements.
 # Algorithm : Find the lowest value in an array.
@@ -57,10 +57,10 @@ print('Lowest Value: ', LowestValue)
 </details>
 
 <details>
-<summary><b>DSA Bubble Sort</b></summary>
+<summary><b>Bubble Sort</b></summary>
 
 ```python
-# DSA Bubble Sort
+# Bubble Sort
 
 # Algorithm used to sort an array from the lowest value to the highest value.
 # Time Complexity for Bubble Sort is O(n^2)
@@ -80,10 +80,10 @@ print("Sorted Array: ", array)
 </details>
 
 <details>
-<summary><b>DSA Selection Sort</b></summary>
+<summary><b>Selection Sort</b></summary>
 
 ```python
-# DSA Selection Sort
+# Selection Sort
 # Finds the lowest value in an array and moves it to the front of array.
 # Time Complexity of Selection Sort is O(n^2)
 
@@ -105,13 +105,13 @@ print("Sorted Array: ", array)
 </details>
 
 <details>
-<summary><b>DSA Insertion Sort</b></summary>
+<summary><b>Insertion Sort</b></summary>
 
 ```python
-# DSA Insertion Sort
+# Insertion Sort
 # This is a method where one part of the array holds the sorted values and the other
 # part of the array holds unsorted values
-# Time Complexity for DSA Insertion Sort is O(n^2)
+# Time Complexity for Insertion Sort is O(n^2)
 
 array = [64, 34, 25, 12,22,11,90,5]
 
@@ -132,15 +132,15 @@ print("Sorted Array: ", array)
 </details>
 
 <details>
-<summary><b>DSA Quicksort</b></summary>
+<summary><b>Quicksort</b></summary>
 
 ```python
-# DSA Quicksort
+# Quicksort
 # One of the fastest sorting algorithms.
 # Chooses one of the values as the Pivot element and moves the other
 # values so that lower values are on the left of the pivot element and the
 # higher ones are on the right side of it.
-# The time complexity involved here is O(nlogn)
+# The average time complexity is O(nlogn), the worst case is O(n^2)
 
 def partition(array, low, high):
     pivot = array[high]
@@ -171,10 +171,10 @@ print("Sorted Array: ", array)
 </details>
 
 <details>
-<summary><b>DSA Counting Sort</b></summary>
+<summary><b>Counting Sort</b></summary>
 
 ```python
-# DSA Counting Sort
+# Counting Sort
 # The Counting Sort Algorithm sorts an array by counting the number of times
 # each value occurs
 # Time Complexity : O(n + k)
@@ -204,10 +204,10 @@ print("Sorted array:", sortedArr)
 </details>
 
 <details>
-<summary><b>DSA Radix Sort</b></summary>
+<summary><b>Radix Sort</b></summary>
 
 ```python
-# DSA Radix Sort
+# Radix Sort
 # Sorts an array by individual digits, starting with the least significant
 # digit (the rightmost one)
 # The Time Complexity for Radix Sort is O(n.k)
@@ -241,10 +241,10 @@ print("Sorted Array:", Array)
 </details>
 
 <details>
-<summary><b>DSA Merge Sort</b></summary>
+<summary><b>Merge Sort</b></summary>
 
 ```python
-# DSA Merge Sort
+# Merge Sort
 # This is a divide and conquer algorithm that sorts an array by first breaking
 # it down into smaller arrays, and then, building the array back together
 # the correct way so that it is sorted
@@ -291,10 +291,10 @@ print("Sorted array:", sortedArr)
 </details>
 
 <details>
-<summary><b>DSA Linear Search</b></summary>
+<summary><b>Linear Search</b></summary>
 
 ```python
-# DSA Linear Search
+# Linear Search
 # Searches through the array and returns the index of the value it searches for.
 # Time Complexity for Linear Search is O(n)
 
@@ -321,11 +321,11 @@ else:
 </details>
 
 <details>
-<summary><b>DSA Binary Search</b></summary>
+<summary><b>Binary Search</b></summary>
 
 ```python
-# DSA Binary Search
-# Searches through an array and returns the index of the value it searches for
+# Binary Search
+# Searches through a sorted array and returns the index of the value it searches for
 # Time Complexity here is O(log2n)
 
 
@@ -364,19 +364,18 @@ else:
 ### Linked Lists
 
 <details>
-<summary><b>DSA Linked Lists in Memory</b></summary>
+<summary><b>Linked Lists in Memory</b></summary>
 
 ```python
 # Topic : Linked Lists
 
-# DSA Linked Lists in Memory
+# Linked Lists in Memory
 # A Linked List is, as the word implies, a list where the nodes
 # are linked together. Each node contains data and a pointer.
 # The way they are linked together is that each node points to
 # where in the memory the next node is placed.
 
 
-# Linked List Implementation in Python and Java
 # Basic Linked List in Python
 
 class Node:
@@ -404,10 +403,10 @@ print("null")
 </details>
 
 <details>
-<summary><b>DSA Singly Linked List</b></summary>
+<summary><b>Singly Linked List</b></summary>
 
 ```python
-# DSA Linked Lists Types
+# Linked Lists Types
 
 # Singly , Doubly, and Circular
 
@@ -441,7 +440,7 @@ print("null")
 </details>
 
 <details>
-<summary><b>DSA Doubly Linked List</b></summary>
+<summary><b>Doubly Linked List</b></summary>
 
 ```python
 #2 Doubly Linked List Implementation
@@ -489,7 +488,7 @@ print("null")
 </details>
 
 <details>
-<summary><b>DSA Circular Singly Linked List</b></summary>
+<summary><b>Circular Singly Linked List</b></summary>
 
 ```python
 #3 Circular Singly Linked List Implementation
@@ -523,7 +522,7 @@ print("...")
 </details>
 
 <details>
-<summary><b>DSA Circular Doubly Linked List</b></summary>
+<summary><b>Circular Doubly Linked List</b></summary>
 
 ```python
 # Circular Doubly Linked List Implementation
@@ -575,5 +574,392 @@ print("...")
 ```
 
 </details>
+
+<details>
+<summary><b>Traversal</b></summary>
+
+```python
+# Linked List Operations
+
+# Basic things we can do with a Linked List are :
+# Traversal, Remove a node, Insert a node, Sort
+
+# Traversal means going through the Linked List by following the links from
+# one node to the next.
+
+# It is usually done to search for a specific node, and read or modify the node's
+# content, remove the node, or insert a node right after or before that node.
+
+class Node:
+    def __init__(self,data):
+        self.data = data
+        self.next = None
+
+def traverseAndPrint(head):
+    currentNode = head
+    while currentNode:
+        print(currentNode.data, end=" ->")
+        currentNode = currentNode.next
+    print("null")
+
+node1 = Node(7)
+node2 = Node(11)
+node3 = Node(3)
+node4 = Node(2)
+node5 = Node(9)
+
+node1.next = node2
+node2.next = node3
+node3.next = node4
+node4.next = node5
+
+traverseAndPrint(node1)
+```
+
+</details>
+
+<details>
+<summary><b>Find the Lowest Value</b></summary>
+
+```python
+# Finding the lowest value in a singly linked list
+
+class Node:
+    def __init__(self,data):
+        self.data = data
+        self.next = None
+
+def findLowestValue(head):
+
+    minValue = head.data
+    currentNode = head.next
+
+    while currentNode:
+        if currentNode.data < minValue:
+            minValue = currentNode.data
+        currentNode = currentNode.next
+
+    return minValue
+
+node1 = Node(7)
+node2 = Node(11)
+node3 = Node(3)
+node4 = Node(2)
+node5 = Node(9)
+
+node1.next = node2
+node2.next = node3
+node3.next = node4
+node4.next = node5
+
+print("The lowest value in the linked list is:", findLowestValue(node1))
+```
+
+</details>
+
+<details>
+<summary><b>Delete a Node</b></summary>
+
+```python
+# Deleting a specific node in a singly Linked List
+
+class Node:
+    def __init__(self,data):
+        self.data = data
+        self.next = None
+
+def traverseAndPrint(head):
+    currentNode = head
+    while currentNode:
+        print(currentNode.data, end=" ->")
+        currentNode = currentNode.next
+
+    print("null")
+
+def deleteSpecificNode(head, nodeToDelete):
+
+    if head == nodeToDelete:
+        return head.next
+
+    currentNode = head
+    while currentNode.next and currentNode.next != nodeToDelete:
+        currentNode = currentNode.next
+
+    if currentNode.next is None:
+        return head
+
+    currentNode.next = currentNode.next.next
+
+    return head
+
+node1 = Node(7)
+node2 = Node(11)
+node3 = Node(3)
+node4 = Node(2)
+node5 = Node(9)
+
+
+node1.next = node2
+node2.next = node3
+node3.next = node4
+node4.next = node5
+
+print("Before deletion:")
+traverseAndPrint(node1)
+
+# Delete node4
+node1 = deleteSpecificNode(node1, node4)
+
+print("\nAfter deletion:")
+traverseAndPrint(node1)
+```
+
+</details>
+
+<details>
+<summary><b>Insert a Node</b></summary>
+
+```python
+# Inserting a node in a singly Linked List
+# Most of the time, the time complexity of Linked List operations is O(n)
+
+class Node:
+    def __init__(self,data):
+        self.data = data
+        self.next = None
+
+def traverseAndPrint(head):
+    currentNode = head
+
+    while currentNode:
+        print(currentNode.data, end=" ->")
+        currentNode = currentNode.next
+
+    print("null")
+
+
+def insertNodeAtPosition(head, newNode, position):
+    if position == 1:
+        newNode.next = head
+        return newNode
+
+    currentNode = head
+
+    for _ in range(position - 2 ):
+        if currentNode is None:
+            break
+        currentNode = currentNode.next
+
+    # Position is beyond the end of the list
+    if currentNode is None:
+        return head
+
+    newNode.next = currentNode.next
+    currentNode.next = newNode
+    return head
+
+node1 = Node(7)
+node2 = Node(3)
+node3 = Node(2)
+node4 = Node(9)
+
+node1.next = node2
+node2.next = node3
+node3.next = node4
+
+print("Original list:")
+traverseAndPrint(node1)
+
+# Insert a new node with value 97 at position 2
+newNode = Node(97)
+node1 = insertNodeAtPosition(node1, newNode, 2)
+
+print("\nAfter insertion:")
+traverseAndPrint(node1)
+```
+
+</details>
+
+### Stacks and Queues
+
+#### Stacks
+
+<details>
+<summary><b>Introduction</b></summary>
+
+```python
+# Stack : Data Structure that can hold many elements
+# LIFO : Last - In - First - Out
+
+# Basic operations we can do on a stack are :
+# Push, Pop, Peek, isEmpty, Size
+
+# Arrays and Linked Lists can both be used to implement stacks
+```
+
+</details>
+
+<details>
+<summary><b>Stack using Arrays</b></summary>
+
+```python
+# Reasons to implement stacks using arrays:
+
+# Memory Efficient: Array elements do not hold the next
+# element's address like linked list nodes do.
+
+# Easier to implement and understand: Using arrays to implement
+# stacks requires less code than using linked lists.
+
+# A reason for not using arrays to implement stacks:
+
+# Fixed size: An array occupies a fixed part of the memory. This
+# means that it could take up more memory than needed, or if
+# the array fills up, it cannot hold more elements.
+# (Python lists grow on their own, so this does not apply to the code below.)
+
+stack = []
+
+# Push
+stack.append('A')
+stack.append('B')
+stack.append('C')
+print("Stack: ", stack)
+
+# Pop
+element = stack.pop()
+print("Pop: ", element)
+
+# Peek
+topElement = stack[-1]
+print("Peek: ", topElement)
+
+# isEmpty
+isEmpty = not bool(stack)
+print("isEmpty: ", isEmpty)
+
+# Size
+print("Size: ", len(stack))
+```
+
+</details>
+
+<details>
+<summary><b>Stack Class</b></summary>
+
+```python
+# Creating a Data Structure for stacks
+
+class Stack:
+    def __init__(self):
+        self.stack = []
+
+    def push(self, element):
+        self.stack.append(element)
+
+    def pop(self):
+        if self.isEmpty():
+            return "Stack is empty"
+        return self.stack.pop()
+
+    def peek(self):
+        if self.isEmpty():
+            return "Stack is empty"
+        return self.stack[-1]
+
+    def isEmpty(self):
+        return len(self.stack) == 0
+
+    def size(self):
+        return len(self.stack)
+
+
+# Create a stack
+myStack = Stack()
+
+myStack.push('A')
+myStack.push('B')
+myStack.push('C')
+print("Stack: ", myStack.stack)
+
+print("Pop: ", myStack.pop())
+print("Peek: ", myStack.peek())
+print("isEmpty: ", myStack.isEmpty())
+print("Size: ", myStack.size())
+```
+
+</details>
+
+<details>
+<summary><b>Stack using Linked Lists</b></summary>
+
+```python
+# A reason for using Linked Lists to implement stacks:
+
+# Dynamic size: The stack can grow and shrink
+# dynamically, unlike with fixed-size arrays.
+
+# Reasons for not using Linked Lists to implement stacks:
+
+# Extra memory: Each stack element must contain the address
+# to the next element (the next linked list node).
+
+# Readability: The code might be harder to read and write
+# for some because it is longer and more complex.
+
+class Node:
+    def __init__(self, value):
+        self.value = value
+        self.next = None
+
+
+class Stack:
+    def __init__(self):
+        self.head = None
+        self.size = 0
+
+    def push(self, value):
+        new_node = Node(value)
+        if self.head:
+            new_node.next = self.head
+        self.head = new_node
+        self.size += 1
+
+    def pop(self):
+        if self.isEmpty():
+            return "Stack is empty"
+        popped_node = self.head
+        self.head = self.head.next
+        self.size -= 1
+        return popped_node.value
+
+    def peek(self):
+        if self.isEmpty():
+            return "Stack is empty"
+        return self.head.value
+
+    def isEmpty(self):
+        return self.size == 0
+
+    def stackSize(self):
+        return self.size
+
+
+myStack = Stack()
+myStack.push('A')
+myStack.push('B')
+myStack.push('C')
+
+print("Pop: ", myStack.pop())
+print("Peek: ", myStack.peek())
+print("isEmpty: ", myStack.isEmpty())
+print("Size: ", myStack.stackSize())
+```
+
+</details>
+
+#### Queues
+
+Coming next.
 
 </details>
