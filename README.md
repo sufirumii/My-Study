@@ -1003,20 +1003,3 @@ print("Size: ", myStack.stackSize())
 Coming next.
 
 </details>
-
-<details>
-<summary><b>Time Complexity Cheat Sheet</b></summary>
-
-| Topic | Average time | Worst time |
-|---|---|---|
-| Bubble, Selection, Insertion Sort | O(n²) | O(n²) |
-| Quicksort | O(n log n) | O(n²) |
-| Merge Sort | O(n log n) | O(n log n) |
-| Counting Sort (k = largest value) | O(n + k) | O(n + k) |
-| Radix Sort (d = digits in largest value) | O(n · d) | O(n · d) |
-| Linear Search | O(n) | O(n) |
-| Binary Search | O(log n) | O(log n) |
-| Linked List search, insert or delete by position | O(n) | O(n) |
-| Stack push, pop, peek | O(1) | O(1) |
-
-</details>
