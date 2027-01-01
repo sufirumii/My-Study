@@ -815,6 +815,11 @@ traverseAndPrint(node1)
 </details>
 
 <details>
+<summary><b>Stacks and Queues</b></summary>
+
+<blockquote>
+
+<details>
 <summary><b>Stacks</b></summary>
 
 <blockquote>
@@ -1121,7 +1126,7 @@ class Queue:
     def enqueue(self, element):
         new_node = Node(element)
         if self.rear is None:
-            self.fromt = self.rear = new_node
+            self.front = self.rear = new_node
             self.length += 1
             return
 
@@ -1177,6 +1182,193 @@ print("Peek: ", myQueue.peek())
 print("isEmpty: ", myQueue.isEmpty())
 
 print("Size: ", myQueue.size())
+```
+
+</details>
+
+</blockquote>
+
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary><b>Hash Tables</b></summary>
+
+<blockquote>
+
+<details>
+<summary><b>Hash Tables</b></summary>
+
+```python
+# Hash Table
+# A data structure that uses a hash function to decide where each item is stored.
+# The place an item goes into is called a bucket.
+# When two items land in the same bucket, it is called a collision.
+# Here each bucket is a list, so it can hold more than one item.
+# Search, add and delete are O(1) on average and O(n) in the worst case.
+
+my_list = [[] for _ in range(10)]
+
+
+def hash_function(value):
+    # Add up the character codes, then keep the result between 0 and 9
+    return sum(ord(char) for char in value) % 10
+
+
+def add(name):
+    my_list[hash_function(name)].append(name)
+
+
+def contains(name):
+    return name in my_list[hash_function(name)]
+
+
+add("Bob")
+add("Pete")
+add("Jones")
+add("Lisa")
+add("Siri")
+
+print(my_list)
+print("Contains Pete:", contains("Pete"))
+print("Contains Adele:", contains("Adele"))
+```
+
+</details>
+
+<details>
+<summary><b>Hash Sets</b></summary>
+
+```python
+# Hash Set
+# A Hash Table that stores only unique values (no duplicates).
+# Used to quickly check whether something is present.
+
+class SimpleHashSet:
+
+    def __init__(self, size=10):
+        self.size = size
+        self.buckets = [[] for _ in range(size)]
+
+    def hash_function(self, value):
+        return sum(ord(char) for char in value) % self.size
+
+    def add(self, value):
+        bucket = self.buckets[self.hash_function(value)]
+        if value not in bucket:
+            bucket.append(value)
+
+    def contains(self, value):
+        return value in self.buckets[self.hash_function(value)]
+
+    def remove(self, value):
+        bucket = self.buckets[self.hash_function(value)]
+        if value in bucket:
+            bucket.remove(value)
+
+    def print_set(self):
+        print("Hash Set Contents:")
+        for index, bucket in enumerate(self.buckets):
+            print(f"Bucket {index}: {bucket}")
+
+
+hash_set = SimpleHashSet(size=10)
+
+hash_set.add("Charlotte")
+hash_set.add("Thomas")
+hash_set.add("Jens")
+hash_set.add("Peter")
+hash_set.add("Peter")  # Duplicate, will not be added again
+
+hash_set.print_set()
+
+print("\nContains 'Peter':", hash_set.contains("Peter"))
+hash_set.remove("Peter")
+print("Contains 'Peter':", hash_set.contains("Peter"))
+```
+
+</details>
+
+<details>
+<summary><b>Hash Maps</b></summary>
+
+```python
+# Hash Map
+# A Hash Table that stores key-value pairs.
+# The key decides the bucket, and the value is stored along with it.
+
+class SimpleHashMap:
+
+    def __init__(self, size=100):
+        self.size = size
+        self.buckets = [[] for _ in range(size)]  # A list of buckets, each is a list (to handle collisions)
+
+    def hash_function(self, key):
+        # Sum only the numerical values of the key, ignoring non-numeric characters
+        numeric_sum = sum(int(char) for char in key if char.isdigit())
+        return numeric_sum % 10  # Perform modulo 10 on the sum
+
+    def put(self, key, value):
+        # Add or update a key-value pair
+        index = self.hash_function(key)
+        bucket = self.buckets[index]
+        for i, (k, v) in enumerate(bucket):
+            if k == key:
+                bucket[i] = (key, value)  # Update existing key
+                return
+        bucket.append((key, value))  # Add new key-value pair if not found
+
+    def get(self, key):
+        # Retrieve a value by key
+        index = self.hash_function(key)
+        bucket = self.buckets[index]
+        for k, v in bucket:
+            if k == key:
+                return v
+        return None  # Key not found
+
+    def remove(self, key):
+        # Remove a key-value pair
+        index = self.hash_function(key)
+        bucket = self.buckets[index]
+        for i, (k, v) in enumerate(bucket):
+            if k == key:
+                del bucket[i]  # Remove the key-value pair
+                return
+
+    def print_map(self):
+        # Print all key-value pairs in the hash map
+        print("Hash Map Contents:")
+        for index, bucket in enumerate(self.buckets):
+            print(f"Bucket {index}: {bucket}")
+
+
+# Creating the Hash Map from the simulation
+hash_map = SimpleHashMap(size=10)
+
+# Adding some entries
+hash_map.put("123-4567", "Charlotte")
+hash_map.put("123-4568", "Thomas")
+hash_map.put("123-4569", "Jens")
+hash_map.put("123-4570", "Peter")
+hash_map.put("123-4571", "Lisa")
+hash_map.put("123-4672", "Adele")
+hash_map.put("123-4573", "Michaela")
+hash_map.put("123-6574", "Bob")
+
+hash_map.print_map()
+
+# Demonstrating retrieval
+print("\nName associated with '123-4570':", hash_map.get("123-4570"))
+
+print("Updating the name for '123-4570' to 'James'")
+hash_map.put("123-4570","James")
+
+# Checking if Peter is still there
+print("Name associated with '123-4570':", hash_map.get("123-4570"))
 ```
 
 </details>
